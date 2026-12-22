@@ -1,0 +1,941 @@
+{
+  "dataset": "AI Model Pricing Comparison",
+  "source": "https://compareai.today",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "compareai.today",
+  "updated": "2026-12-22",
+  "version": "2026-12",
+  "unit": "USD per million tokens (MTok)",
+  "models": [
+    {
+      "id": "fable-5.2",
+      "name": "Claude Fable 5.2",
+      "provider": "anthropic",
+      "providerName": "Anthropic",
+      "tier": "Premium",
+      "inputPerMTok": 8,
+      "outputPerMTok": 40,
+      "contextWindow": "1M tokens",
+      "batchDiscount": true,
+      "notes": "Current top tier (Nov 9, 2026), for demanding reasoning and long-horizon agentic work, at $8/$40 against Fable 5.1's $10/$50. Cache reads $0.20/MTok (0.025x input, the same multiplier as Fable 5.1). Batch $4/$20. Fast mode $16/$80. 128K max output; adaptive thinking is always on. Claude Mythos 5.2, which Anthropic says has the same capabilities, is limited to organizations verified through Anthropic's verification programs."
+    },
+    {
+      "id": "fable-5.1",
+      "name": "Claude Fable 5.1",
+      "provider": "anthropic",
+      "providerName": "Anthropic",
+      "tier": "Premium",
+      "inputPerMTok": 10,
+      "outputPerMTok": 50,
+      "contextWindow": "1M tokens",
+      "batchDiscount": true,
+      "notes": "Previous top tier (Sep 1, 2026), replacing Fable 5 at the same $10/$50, and now legacy since Fable 5.2 (Nov 9, 2026) arrived at $8/$40. Cache reads cut 75% to $0.25/MTok (0.025x input, as on Fable 5.2, against 0.05x on Opus 5.5 and Sonnet 5.5 and 0.1x on the other Claude models). 128K max output; thinking is always on."
+    },
+    {
+      "id": "fable-5",
+      "name": "Claude Fable 5",
+      "provider": "anthropic",
+      "providerName": "Anthropic",
+      "tier": "Premium",
+      "inputPerMTok": 10,
+      "outputPerMTok": 50,
+      "contextWindow": "1M tokens",
+      "batchDiscount": true,
+      "notes": "Previous top tier (June 9, 2026), now legacy after Fable 5.1 replaced it at the same $10/$50. Cached read $1.00, four times Fable 5.1's rate."
+    },
+    {
+      "id": "opus-5.6",
+      "name": "Claude Opus 5.6",
+      "provider": "anthropic",
+      "providerName": "Anthropic",
+      "tier": "Premium",
+      "inputPerMTok": 4,
+      "outputPerMTok": 20,
+      "contextWindow": "1M tokens",
+      "batchDiscount": true,
+      "notes": "Newest Opus (Dec 21, 2026), for long-running agentic coding and knowledge work, at the same $4/$20 as Opus 5.5. Cache reads $0.20/MTok (0.05x input, the same multiplier as Opus 5.5). Batch $2/$10. 128K max output; adaptive thinking is always on, default effort medium. Requires 30-day data retention unless your organization is eligible for zero data retention."
+    },
+    {
+      "id": "opus-5.5",
+      "name": "Claude Opus 5.5",
+      "provider": "anthropic",
+      "providerName": "Anthropic",
+      "tier": "Premium",
+      "inputPerMTok": 4,
+      "outputPerMTok": 20,
+      "contextWindow": "1M tokens",
+      "batchDiscount": true,
+      "notes": "Previous Opus flagship (Sep 22, 2026), 20% cheaper than Opus 5 on both input and output, and now legacy since Opus 5.6 (Dec 21, 2026) arrived at the same $4/$20. Cache reads $0.20/MTok (0.05x input, half the standard Claude multiplier). Fast mode $8/$40. 128K max output; thinking is always on, default effort medium."
+    },
+    {
+      "id": "opus-5",
+      "name": "Claude Opus 5",
+      "provider": "anthropic",
+      "providerName": "Anthropic",
+      "tier": "Premium",
+      "inputPerMTok": 5,
+      "outputPerMTok": 25,
+      "contextWindow": "1M tokens",
+      "batchDiscount": true,
+      "notes": "Previous Opus flagship (July 24, 2026), superseded by Opus 5.5 at $4/$20. Launched at the same $5/$25 as Opus 4.8. Cached read $0.50. Fast mode $10/$50. Prompt-cache minimum 512 tokens."
+    },
+    {
+      "id": "opus-4.8",
+      "name": "Claude Opus 4.8",
+      "provider": "anthropic",
+      "providerName": "Anthropic",
+      "tier": "Premium",
+      "inputPerMTok": 5,
+      "outputPerMTok": 25,
+      "contextWindow": "1M tokens",
+      "batchDiscount": true,
+      "notes": "Earlier Opus flagship (May 2026), superseded by Opus 5 at the same $5/$25 price and now legacy. Cached read $0.50. No fast mode: Anthropic removed it for Opus 4.8 on Nov 30, 2026 (deprecated Oct 30, 2026); the model itself remains available."
+    },
+    {
+      "id": "opus-4.7",
+      "name": "Claude Opus 4.7",
+      "provider": "anthropic",
+      "providerName": "Anthropic",
+      "tier": "Premium",
+      "inputPerMTok": 5,
+      "outputPerMTok": 25,
+      "contextWindow": "1M tokens",
+      "batchDiscount": true,
+      "notes": "Older Opus release. The 4.7-generation tokenizer bills roughly 30% more tokens than 4.6 for the same text."
+    },
+    {
+      "id": "sonnet-5.6",
+      "name": "Claude Sonnet 5.6",
+      "provider": "anthropic",
+      "providerName": "Anthropic",
+      "tier": "Standard",
+      "inputPerMTok": 2,
+      "outputPerMTok": 10,
+      "contextWindow": "1M tokens",
+      "batchDiscount": true,
+      "notes": "Newest Sonnet (Dec 21, 2026), for well-scoped coding, agent and enterprise workloads, at the same $2/$10 as Sonnet 5.5. Cache reads $0.10/MTok (0.05x input, the same multiplier as Sonnet 5.5); cache writes $2.50 (5m) and $4.00 (1h). Batch $1/$5. 128K max output. Adaptive thinking is always on, default effort medium (Sonnet 5.5 defaults to high)."
+    },
+    {
+      "id": "sonnet-5.5",
+      "name": "Claude Sonnet 5.5",
+      "provider": "anthropic",
+      "providerName": "Anthropic",
+      "tier": "Standard",
+      "inputPerMTok": 2,
+      "outputPerMTok": 10,
+      "contextWindow": "1M tokens",
+      "batchDiscount": true,
+      "notes": "Previous Standard flagship (Sep 28, 2026), replacing Sonnet 5 at the same $2/$10, and now legacy since Sonnet 5.6 (Dec 21, 2026) arrived at the same price. Cached read $0.10 (0.05x input, the same multiplier as Opus 5.5) since Oct 7, 2026, when Anthropic halved it from $0.20; cache writes unchanged at $2.50 (5m) and $4.00 (1h). 128K max output (300K on the Batch API, beta). Same tokenizer as Sonnet 5. Adaptive thinking, default effort high. No fast mode."
+    },
+    {
+      "id": "sonnet-5",
+      "name": "Claude Sonnet 5",
+      "provider": "anthropic",
+      "providerName": "Anthropic",
+      "tier": "Standard",
+      "inputPerMTok": 2,
+      "outputPerMTok": 10,
+      "contextWindow": "1M tokens",
+      "batchDiscount": true,
+      "notes": "Previous Standard flagship, now legacy after Sonnet 5.5 replaced it on Sep 28, 2026 at the same $2/$10. That launch rate became the standard price on Aug 10, 2026, when Anthropic cancelled the scheduled Sep 1 rise to $3/$15. Cached read $0.20, 5m cache write $2.50, 1h cache write $4.00. New tokenizer bills ~30% more tokens than Sonnet 4.6 (1.0-1.35x). Full 1M context at standard rates."
+    },
+    {
+      "id": "sonnet-4.6",
+      "name": "Claude Sonnet 4.6",
+      "provider": "anthropic",
+      "providerName": "Anthropic",
+      "tier": "Standard",
+      "inputPerMTok": 3,
+      "outputPerMTok": 15,
+      "contextWindow": "1M tokens",
+      "batchDiscount": true,
+      "notes": "Older Sonnet, superseded by Sonnet 5 and now Sonnet 5.5. Still strong for production workloads, and on the older tokenizer, so the same text counts as fewer tokens than on Sonnet 5.x."
+    },
+    {
+      "id": "haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "provider": "anthropic",
+      "providerName": "Anthropic",
+      "tier": "Budget",
+      "inputPerMTok": 0.1,
+      "outputPerMTok": 0.5,
+      "contextWindow": "1M tokens",
+      "batchDiscount": true,
+      "notes": "Budget flagship (Oct 7, 2026), replacing Haiku 4.5 at a tenth of its price. Rates shown are for prompts up to 100K tokens: a prompt over 100K bills the whole request at $0.50/$2.50, and cache reads and writes count toward the threshold. Cached read $0.01 (0.1x input), 5m cache write $0.125, 1h cache write $0.20, all 5x above 100K. Batch $0.05/$0.25 ($0.25/$1.25 above 100K). Ties GPT-6 Luna's $0.10/$0.50 on short prompts. Newer tokenizer counts the same text as ~30% more tokens than Haiku 4.5. 128K max output (300K on the Batch API, beta). Adaptive thinking, default effort medium."
+    },
+    {
+      "id": "haiku-4.5",
+      "name": "Claude Haiku 4.5",
+      "provider": "anthropic",
+      "providerName": "Anthropic",
+      "tier": "Budget",
+      "inputPerMTok": 1,
+      "outputPerMTok": 5,
+      "contextWindow": "200k tokens",
+      "batchDiscount": true,
+      "notes": "Previous budget model, now legacy after Haiku 5.5 replaced it on Oct 7, 2026. Haiku 5.5 is cheaper at every prompt length: a tenth of the price up to 100K tokens and half above. Cached read $0.10, 5m cache write $1.25, 1h cache write $2.00. 64K max output. On the older tokenizer, so the same text counts as fewer tokens than on Haiku 5.5."
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "provider": "openai",
+      "providerName": "OpenAI",
+      "tier": "Premium",
+      "inputPerMTok": 8,
+      "outputPerMTok": 40,
+      "contextWindow": "1.05M",
+      "batchDiscount": true,
+      "notes": "OpenAI's flagship model (Dec 11, 2026), a reasoning model for complex coding, visual design and research, at the same $8/$40 as GPT-6.2 Astra. Cached input $0.40 (5% of input), cache write $10.00 (1.25x input). $16/$60 above 272K. Fast mode bills 2x; no Ultrafast mode. 128K max output. Takes audio input in the Responses API."
+    },
+    {
+      "id": "gpt-6.2-astra",
+      "name": "GPT-6.2 Astra",
+      "provider": "openai",
+      "providerName": "OpenAI",
+      "tier": "Premium",
+      "inputPerMTok": 8,
+      "outputPerMTok": 40,
+      "contextWindow": "1.05M",
+      "batchDiscount": true,
+      "notes": "Previous top tier (Nov 17, 2026), now legacy since GPT-6.3 Astra (Dec 11, 2026) arrived at the same $8/$40. Launched below GPT-6 Astra's $10/$50. Cached input $0.40 (5% of input), cache write $10.00 (1.25x input). $16/$60 above 272K. Fast mode bills 2x. 128K max output. No 'none' reasoning effort, and tool calling requires the Responses API."
+    },
+    {
+      "id": "gpt-6-astra",
+      "name": "GPT-6 Astra",
+      "provider": "openai",
+      "providerName": "OpenAI",
+      "tier": "Premium",
+      "inputPerMTok": 10,
+      "outputPerMTok": 50,
+      "contextWindow": "1.05M",
+      "batchDiscount": true,
+      "notes": "Previous top tier (Sep 3, 2026), now legacy since GPT-6.2 Astra (Nov 17, 2026) arrived at $8/$40. Cached read $1.00, cache write $12.50 (1.25x input). $20/$75 above 272K. Fast mode bills 2x, and the Ultrafast tier (late Sep 2026) bills 6x ($60/$300). 128K max output. No 'none' reasoning effort or custom temperature/top_p, and tool calling requires the Responses API."
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "name": "GPT-6.2 Sol",
+      "provider": "openai",
+      "providerName": "OpenAI",
+      "tier": "Standard",
+      "inputPerMTok": 2,
+      "outputPerMTok": 10,
+      "contextWindow": "1.05M",
+      "batchDiscount": true,
+      "notes": "Mid tier (Nov 17, 2026), which OpenAI calls its go-to model for everyday work, at the same $2/$10 as GPT-6.1 Sol. Cached input $0.10 (5% of input), cache write $2.50. $4/$15 above 272K. Fast mode bills 2x. 128K max output. No 'none' reasoning effort, and tool calling requires the Responses API."
+    },
+    {
+      "id": "gpt-6.1-sol",
+      "name": "GPT-6.1 Sol",
+      "provider": "openai",
+      "providerName": "OpenAI",
+      "tier": "Standard",
+      "inputPerMTok": 2,
+      "outputPerMTok": 10,
+      "contextWindow": "1.05M",
+      "batchDiscount": true,
+      "notes": "Previous mid tier (Sep 29, 2026), now legacy since GPT-6.2 Sol (Nov 17, 2026) arrived at the same $2/$10. Replaced GPT-6 Sol (Sep 22, also $2/$10) a week after launch. Cached input $0.10, 5% of input where most OpenAI models charge 10%. Cache write $2.50. $4/$15 above 272K. 128K max output."
+    },
+    {
+      "id": "gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "provider": "openai",
+      "providerName": "OpenAI",
+      "tier": "Budget",
+      "inputPerMTok": 0.1,
+      "outputPerMTok": 0.5,
+      "contextWindow": "1.05M",
+      "batchDiscount": true,
+      "notes": "Budget tier (Sep 22, 2026) and OpenAI's cheapest current-generation model, half the price of GPT-5.6 Luna on input. OpenAI's named replacement for GPT-5.4 Nano. Cached input $0.01, cache write $0.125. $0.20/$0.75 above 272K. 128K max output. Claude Haiku 5.5 (Oct 7) matches $0.10/$0.50, but only on prompts up to 100K tokens."
+    },
+    {
+      "id": "gpt-6.1-terra",
+      "name": "GPT-6.1 Terra",
+      "provider": "openai",
+      "providerName": "OpenAI",
+      "tier": "Standard",
+      "inputPerMTok": 1,
+      "outputPerMTok": 5,
+      "contextWindow": "1.05M",
+      "batchDiscount": true,
+      "notes": "Newest Terra model (Oct 26, 2026), which OpenAI pitches for visual reasoning, computer use and writing. Cached input $0.05 (5% of input), cache write $1.25. $2/$7.50 above 272K. 128K max output. Tool calling requires the Responses API."
+    },
+    {
+      "id": "gpt-5.6-sol",
+      "name": "GPT-5.6 Sol",
+      "provider": "openai",
+      "providerName": "OpenAI",
+      "tier": "Premium",
+      "inputPerMTok": 5,
+      "outputPerMTok": 30,
+      "contextWindow": "1.05M",
+      "batchDiscount": true,
+      "notes": "GA Jul 9, 2026. List $5/$30 since Dec 1, 2026, after a promotional $4/$20 that began Aug 21, 2026. GPT-6.2 Sol ($2/$10) costs well under half as much. Cached read $0.50, cache write $6.25 (1.25x input). 2x in/1.5x out above 272K."
+    },
+    {
+      "id": "gpt-5.6-terra",
+      "name": "GPT-5.6 Terra",
+      "provider": "openai",
+      "providerName": "OpenAI",
+      "tier": "Standard",
+      "inputPerMTok": 2,
+      "outputPerMTok": 12,
+      "contextWindow": "1.05M",
+      "batchDiscount": true,
+      "notes": "Previous mid tier (GA Jul 9, 2026). Cut 20% from $2.50/$15.00 on Jul 30, 2026. GPT-6.1 Sol now matches its input price and undercuts it on output ($10 vs $12). Cached read $0.20, cache write $2.50 (1.25x input). 2x in/1.5x out above 272K."
+    },
+    {
+      "id": "gpt-5.6-luna",
+      "name": "GPT-5.6 Luna",
+      "provider": "openai",
+      "providerName": "OpenAI",
+      "tier": "Budget",
+      "inputPerMTok": 0.2,
+      "outputPerMTok": 1.2,
+      "contextWindow": "1.05M",
+      "batchDiscount": true,
+      "notes": "Previous budget tier (GA Jul 9, 2026). Cut 80% from $1.00/$6.00 on Jul 30, 2026. GPT-6 Luna ($0.10/$0.50, Sep 22) now undercuts it on both input and output. Cached read $0.02, cache write $0.25 (1.25x input). 2x in/1.5x out above 272K."
+    },
+    {
+      "id": "gpt-5.5",
+      "name": "GPT-5.5",
+      "provider": "openai",
+      "providerName": "OpenAI",
+      "tier": "Premium",
+      "inputPerMTok": 5,
+      "outputPerMTok": 30,
+      "contextWindow": "1.05M",
+      "batchDiscount": true,
+      "notes": "Earlier flagship (Apr 2026). GPT-5.6 Sol lists at the same $5/$30, and GPT-6.1 Sol ($2/$10) undercuts it. Cached input $0.50. 2x in/1.5x out above 272K."
+    },
+    {
+      "id": "gpt-5.5-pro",
+      "name": "GPT-5.5 Pro",
+      "provider": "openai",
+      "providerName": "OpenAI",
+      "tier": "Premium",
+      "inputPerMTok": 30,
+      "outputPerMTok": 180,
+      "contextWindow": "1.05M",
+      "batchDiscount": true,
+      "notes": "Highest-precision flagship variant (GA). Most expensive model tracked. $60/$270 above 272K."
+    },
+    {
+      "id": "gpt-5.4",
+      "name": "GPT-5.4",
+      "provider": "openai",
+      "providerName": "OpenAI",
+      "tier": "Premium",
+      "inputPerMTok": 2.5,
+      "outputPerMTok": 15,
+      "contextWindow": "1.05M",
+      "batchDiscount": true,
+      "notes": "Previous flagship. Cached input $0.25. 2x in/1.5x out above 272K."
+    },
+    {
+      "id": "gpt-5.4-mini",
+      "name": "GPT-5.4 Mini",
+      "provider": "openai",
+      "providerName": "OpenAI",
+      "tier": "Standard",
+      "inputPerMTok": 0.75,
+      "outputPerMTok": 4.5,
+      "contextWindow": "400K",
+      "batchDiscount": true,
+      "notes": "Balanced performance and cost."
+    },
+    {
+      "id": "gpt-5.4-nano",
+      "name": "GPT-5.4 Nano",
+      "provider": "openai",
+      "providerName": "OpenAI",
+      "tier": "Budget",
+      "inputPerMTok": 0.2,
+      "outputPerMTok": 1.25,
+      "contextWindow": "400K",
+      "batchDiscount": true,
+      "notes": "Cheapest GPT-5.4 model. Deprecated Oct 1, 2026: API shutdown Apr 1, 2027, with GPT-6 Luna ($0.10/$0.50) as OpenAI's recommended replacement."
+    },
+    {
+      "id": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "provider": "google",
+      "providerName": "Google",
+      "tier": "Premium",
+      "inputPerMTok": 3,
+      "outputPerMTok": 15,
+      "contextWindow": "1M",
+      "batchDiscount": true,
+      "notes": "Gemini 4 model (GA Nov 18, 2026), which Google says brings frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows. Cached input $0.15, implicit caching only. Not on the free tier. Thinking levels low, medium, the default high and xhigh."
+    },
+    {
+      "id": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "provider": "google",
+      "providerName": "Google",
+      "tier": "Premium",
+      "inputPerMTok": 4,
+      "outputPerMTok": 20,
+      "contextWindow": "1M",
+      "batchDiscount": true,
+      "notes": "Google's most capable reasoning model (GA Nov 10, 2026), built for complex software engineering, multimodal knowledge work, scientific reasoning and cybersecurity defense. List $4/$20 since Dec 1, 2026, after an introductory $2/$10 that ended Nov 30, 2026. Cached input $0.20, implicit caching only. Not on the free tier. Since Dec 15, 2026 Google routes API requests for the deprecated Gemini 4 Argon from existing projects to it, billed at Gemini 4 Carbon rates."
+    },
+    {
+      "id": "gemini-helium",
+      "name": "Gemini Helium",
+      "provider": "google",
+      "providerName": "Google",
+      "tier": "Standard",
+      "inputPerMTok": 1.5,
+      "outputPerMTok": 7.5,
+      "contextWindow": "1M",
+      "batchDiscount": true,
+      "notes": "Newest Gemini model for high-volume work (GA Dec 18, 2026), succeeding Gemini 4 Hydrogen, which Google says delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. Cached input $0.075, implicit caching only. On the free tier. Five thinking levels: minimal, low, medium, the default high and xhigh."
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "provider": "google",
+      "providerName": "Google",
+      "tier": "Standard",
+      "inputPerMTok": 1.5,
+      "outputPerMTok": 7.5,
+      "contextWindow": "1M",
+      "batchDiscount": true,
+      "notes": "Previous Gemini 4 model for everyday coding and agentic workflows (GA Nov 12, 2026), which Google says brings cutting-edge intelligence to everyone, now legacy since Gemini Helium (Dec 18, 2026) succeeded it at the same $1.50/$7.50. Cached input $0.075, implicit caching only. On the free tier. Adds an xhigh thinking level alongside low, medium and the default high."
+    },
+    {
+      "id": "gemini-3.1-pro",
+      "name": "Gemini 3.1 Pro Preview",
+      "provider": "google",
+      "providerName": "Google",
+      "tier": "Premium",
+      "inputPerMTok": 2,
+      "outputPerMTok": 12,
+      "contextWindow": "1M",
+      "batchDiscount": true,
+      "notes": "Preview release. 1M context. $4/$18 above 200K tokens. Cached input $0.20."
+    },
+    {
+      "id": "gemini-3.8-flash",
+      "name": "Gemini 3.8 Flash",
+      "provider": "google",
+      "providerName": "Google",
+      "tier": "Standard",
+      "inputPerMTok": 0.75,
+      "outputPerMTok": 3.75,
+      "contextWindow": "1M",
+      "batchDiscount": true,
+      "notes": "Newest GA Flash (Sep 2, 2026), Google's most intelligent Flash model. Introductory $0.75/$3.75 through Dec 31, 2026; list price $1.50/$7.50 from Jan 1, 2027. Cached input $0.075 (list $0.15). Google warns it can use more tokens on long, complex tasks by design. Since Dec 1, 2026 Google routes requests for the retired Gemini 2.5 Pro to it, billed at 3.8 Flash rates."
+    },
+    {
+      "id": "gemini-3.6-flash",
+      "name": "Gemini 3.6 Flash",
+      "provider": "google",
+      "providerName": "Google",
+      "tier": "Standard",
+      "inputPerMTok": 0.75,
+      "outputPerMTok": 3.75,
+      "contextWindow": "1M",
+      "batchDiscount": true,
+      "notes": "Previous GA Flash (July 21, 2026), superseded by 3.7 and 3.8 Flash. Halved to an introductory $0.75/$3.75 in mid-August 2026, running through Dec 31, 2026; the $1.50/$7.50 list price returns Jan 1, 2027. Cached input $0.075 (list $0.15). Since Oct 8, 2026 Google routes requests for the retired Gemini 3.5 Flash to it."
+    },
+    {
+      "id": "gemini-3-flash",
+      "name": "Gemini 3 Flash Preview",
+      "provider": "google",
+      "providerName": "Google",
+      "tier": "Standard",
+      "inputPerMTok": 0.5,
+      "outputPerMTok": 3,
+      "contextWindow": "1M",
+      "batchDiscount": true,
+      "notes": "Legacy preview (Dec 2025). Google names 3.6 Flash as its replacement; no shutdown date announced. Cached input $0.05."
+    },
+    {
+      "id": "gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "provider": "google",
+      "providerName": "Google",
+      "tier": "Budget",
+      "inputPerMTok": 0.3,
+      "outputPerMTok": 2.5,
+      "contextWindow": "1M",
+      "batchDiscount": true,
+      "notes": "Newest Flash-Lite (GA, July 21, 2026). Higher-capability tier above 3.1 Flash-Lite. Cached input $0.03. Since Dec 1, 2026 Google routes requests for the retired Gemini 2.5 Flash to it, billed at 3.5 Flash-Lite rates."
+    },
+    {
+      "id": "gemini-3.1-flash-lite",
+      "name": "Gemini 3.1 Flash-Lite",
+      "provider": "google",
+      "providerName": "Google",
+      "tier": "Budget",
+      "inputPerMTok": 0.25,
+      "outputPerMTok": 1.5,
+      "contextWindow": "1M",
+      "batchDiscount": true,
+      "notes": "Previous Flash-Lite (GA, May 2026), superseded by 3.5 Flash-Lite. Shuts down May 7, 2027. Native multimodal input."
+    },
+    {
+      "id": "gemini-2.5-flash-lite",
+      "name": "Gemini 2.5 Flash-Lite",
+      "provider": "google",
+      "providerName": "Google",
+      "tier": "Budget",
+      "inputPerMTok": 0.1,
+      "outputPerMTok": 0.4,
+      "contextWindow": "1M",
+      "batchDiscount": true,
+      "notes": "Lightweight 2.5 variant, closed to new users. Native multimodal input. Cached input $0.01. Since Sep 18, 2026 Google limits the 2.5 models to developers who have used them before. Google deprecated 2.5 Pro and 2.5 Flash on Nov 2, 2026, but says 2.5 Flash-Lite is not deprecated and remains available through the API until further notice. Google steers new projects to Gemini Helium or 3.5 Flash-Lite."
+    },
+    {
+      "id": "grok-4.7",
+      "name": "Grok 4.7",
+      "provider": "xai",
+      "providerName": "xAI",
+      "tier": "Premium",
+      "inputPerMTok": 2,
+      "outputPerMTok": 6,
+      "contextWindow": "500K tokens",
+      "batchDiscount": true,
+      "notes": "Flagship (Sep 21, 2026), xAI's frontier model for coding, agentic tasks and knowledge work. Same $2/$6 and $0.50 cached input as Grok 4.6. $4/$12 above 200K prompt tokens. Batch 20% off. No output limit. Reasoning effort low to xhigh, default high. Also served on xAI's US regional endpoint at 1.1x the global rates."
+    },
+    {
+      "id": "grok-4.6",
+      "name": "Grok 4.6",
+      "provider": "xai",
+      "providerName": "xAI",
+      "tier": "Premium",
+      "inputPerMTok": 2,
+      "outputPerMTok": 6,
+      "contextWindow": "500K tokens",
+      "batchDiscount": true,
+      "notes": "Previous flagship (Aug 12, 2026), superseded by Grok 4.7 at the same $2/$6. Same token rates as Grok 4.5, but cached input is $0.50 (4.5 charges $0.30). $4/$12 above 200K prompt tokens. Batch 20% off. Also served on xAI's US regional endpoint at 1.1x the global rates."
+    },
+    {
+      "id": "grok-4.5",
+      "name": "Grok 4.5",
+      "provider": "xai",
+      "providerName": "xAI",
+      "tier": "Premium",
+      "inputPerMTok": 2,
+      "outputPerMTok": 6,
+      "contextWindow": "500K tokens",
+      "batchDiscount": true,
+      "notes": "Earlier flagship (Jul 8, 2026), superseded by Grok 4.6 and then 4.7, all at the same $2/$6. $4/$12 above 200K prompt tokens. Cached input $0.30. Batch 20% off."
+    },
+    {
+      "id": "grok-4.3",
+      "name": "Grok 4.3",
+      "provider": "xai",
+      "providerName": "xAI",
+      "tier": "Premium",
+      "inputPerMTok": 1.25,
+      "outputPerMTok": 2.5,
+      "contextWindow": "1M tokens",
+      "batchDiscount": true,
+      "notes": "Earlier flagship (May 2026). Cheaper than Grok 4.5 and 4.6 with a larger 1M context. $2.50/$5.00 above 200K prompt tokens. Cached input $0.20. Batch 20% off."
+    },
+    {
+      "id": "grok-4.20",
+      "name": "Grok 4.20",
+      "provider": "xai",
+      "providerName": "xAI",
+      "tier": "Standard",
+      "inputPerMTok": 1.25,
+      "outputPerMTok": 2.5,
+      "contextWindow": "1M tokens",
+      "batchDiscount": true,
+      "notes": "Repriced to match 4.3, including $2.50/$5.00 above 200K prompt tokens. Lowest hallucination rate; reasoning and multi-agent variants."
+    },
+    {
+      "id": "sonar",
+      "name": "Sonar",
+      "provider": "perplexity",
+      "providerName": "Perplexity AI",
+      "tier": "Budget",
+      "inputPerMTok": 0.25,
+      "outputPerMTok": 2.5,
+      "contextWindow": "N/A",
+      "batchDiscount": false,
+      "notes": "Perplexity's own model, now billed through its Agent API (cached input $0.0625). Web search is a separate tool charge of $2.50 per 1,000 calls ($1 with Fast Search), replacing the old per-request fee. Sonar Chat Completions support ended Sep 27, 2026: synchronous and streaming calls are rewritten as Agent API requests, and asynchronous calls no longer work. Sonar Pro, Reasoning Pro and Deep Research map to Agent API effort levels (called presets until Oct 2026) that bill the underlying OpenAI or Anthropic model's rates."
+    },
+    {
+      "id": "hydra-1-flash",
+      "name": "Hydra 1 Flash",
+      "provider": "perplexity",
+      "providerName": "Perplexity AI",
+      "tier": "Budget",
+      "inputPerMTok": 0.15,
+      "outputPerMTok": 0.5,
+      "contextWindow": "1M tokens",
+      "batchDiscount": false,
+      "notes": "Perplexity's own model on its Agent API and Orchestrator API (Dec 16, 2026), with a 1,048,576-token context window and up to 32,768 output tokens. Cached input $0.03. Web search and other tools are billed separately. No batch discount."
+    },
+    {
+      "id": "azure-gpt-6-astra",
+      "name": "Azure GPT-6 Astra",
+      "provider": "azure",
+      "providerName": "Microsoft Azure",
+      "tier": "Premium",
+      "inputPerMTok": 10,
+      "outputPerMTok": 50,
+      "contextWindow": "1.05M",
+      "batchDiscount": false,
+      "notes": "Foundry Global Standard (GA Sep 3, 2026), matching OpenAI direct. Cached input $1.00, cache write $12.50. $20/$75 above 272K. Data Zone deployments cost 10-20% more ($11/$55 to $12/$60, depending on zone). No batch pricing on Azure yet."
+    },
+    {
+      "id": "azure-gpt-5.5",
+      "name": "Azure GPT-5.5",
+      "provider": "azure",
+      "providerName": "Microsoft Azure",
+      "tier": "Premium",
+      "inputPerMTok": 5,
+      "outputPerMTok": 30,
+      "contextWindow": "1.05M",
+      "batchDiscount": true,
+      "notes": "Azure-hosted GPT-5.5 (Foundry Global Standard). Cached input $0.50. 2x in/1.5x out above 272K."
+    },
+    {
+      "id": "azure-gpt-5.4",
+      "name": "Azure GPT-5.4",
+      "provider": "azure",
+      "providerName": "Microsoft Azure",
+      "tier": "Premium",
+      "inputPerMTok": 2.5,
+      "outputPerMTok": 15,
+      "contextWindow": "1.05M",
+      "batchDiscount": true,
+      "notes": "Foundry Global Standard. $5/$22.50 above 272K. Cached input $0.25."
+    },
+    {
+      "id": "azure-gpt-5.2",
+      "name": "Azure GPT-5.2",
+      "provider": "azure",
+      "providerName": "Microsoft Azure",
+      "tier": "Standard",
+      "inputPerMTok": 1.75,
+      "outputPerMTok": 14,
+      "contextWindow": "400K",
+      "batchDiscount": true,
+      "notes": "Previous Azure flagship."
+    },
+    {
+      "id": "azure-gpt-5-mini",
+      "name": "Azure GPT-5 Mini",
+      "provider": "azure",
+      "providerName": "Microsoft Azure",
+      "tier": "Budget",
+      "inputPerMTok": 0.25,
+      "outputPerMTok": 2,
+      "contextWindow": "400K",
+      "batchDiscount": true,
+      "notes": "Budget-friendly Azure option."
+    },
+    {
+      "id": "mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "provider": "mistral",
+      "providerName": "Mistral AI",
+      "tier": "Standard",
+      "inputPerMTok": 0.21,
+      "outputPerMTok": 0.6,
+      "contextWindow": "1M",
+      "batchDiscount": true,
+      "notes": "Public preview (Dec 17, 2026). Open-weight Mixture-of-Experts model (422B, 24B active) for agentic and coding workloads, pretrained with NVIDIA and post-trained by Mistral, under the Mistral Ecosystem Open Weight License. 1M context window. Cached input $0.025. 256K max output."
+    },
+    {
+      "id": "mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "provider": "mistral",
+      "providerName": "Mistral AI",
+      "tier": "Budget",
+      "inputPerMTok": 0.105,
+      "outputPerMTok": 0.3,
+      "contextWindow": "1M",
+      "batchDiscount": true,
+      "notes": "Public preview (Dec 17, 2026). Compact open-weight Mixture-of-Experts model (95B, 6.7B active) for high-volume, latency- and cost-sensitive reasoning and agentic tasks, pretrained with NVIDIA and post-trained by Mistral, under the Mistral Ecosystem Open Weight License. 1M context window. Cached input $0.0125. 256K max output."
+    },
+    {
+      "id": "mistral-large-4",
+      "name": "Mistral Large 4",
+      "provider": "mistral",
+      "providerName": "Mistral AI",
+      "tier": "Premium",
+      "inputPerMTok": 0.7,
+      "outputPerMTok": 2.1,
+      "contextWindow": "1M",
+      "batchDiscount": true,
+      "notes": "Newest Mistral Large, launched in public preview on Oct 6, 2026, with a two-week 50%-off launch discount; Mistral now lists it as generally available. General-purpose multimodal Mixture-of-Experts model with a 1M context window. Mistral released its open weights on Oct 29, 2026, under the Mistral Ecosystem Open Weight License. Cached input $0.07."
+    },
+    {
+      "id": "mistral-large",
+      "name": "Mistral Large 3",
+      "provider": "mistral",
+      "providerName": "Mistral AI",
+      "tier": "Premium",
+      "inputPerMTok": 0.5,
+      "outputPerMTok": 1.5,
+      "contextWindow": "256K",
+      "batchDiscount": true,
+      "notes": "675B open-weight MoE, Mistral's flagship until Mistral Large 4 arrived in public preview on Oct 6, 2026. Context expanded from 32K to 256K. Deprecated Oct 31, 2026: API retires on Apr 30, 2027, with Mistral Large 4 as Mistral's named alternative."
+    },
+    {
+      "id": "mistral-medium-3.5",
+      "name": "Mistral Medium 3.5",
+      "provider": "mistral",
+      "providerName": "Mistral AI",
+      "tier": "Premium",
+      "inputPerMTok": 1.5,
+      "outputPerMTok": 7.5,
+      "contextWindow": "256K",
+      "batchDiscount": true,
+      "notes": "Frontier-class multimodal model for agentic and coding work (v26.04). Open weights under a modified MIT licence. Deprecated Oct 31, 2026: API retires on Apr 30, 2027, with Mistral Large 4 as Mistral's named alternative."
+    },
+    {
+      "id": "mistral-small",
+      "name": "Mistral Small 4",
+      "provider": "mistral",
+      "providerName": "Mistral AI",
+      "tier": "Standard",
+      "inputPerMTok": 0.15,
+      "outputPerMTok": 0.6,
+      "contextWindow": "256K",
+      "batchDiscount": true,
+      "notes": "Latest small generation (v26.03). 256K context."
+    },
+    {
+      "id": "codestral",
+      "name": "Codestral",
+      "provider": "mistral",
+      "providerName": "Mistral AI",
+      "tier": "Standard",
+      "inputPerMTok": 0.3,
+      "outputPerMTok": 0.9,
+      "contextWindow": "128K",
+      "batchDiscount": true,
+      "notes": "Specialized for code generation (codestral-2508). Price cut in May 2026. 128K context. Mistral's only dedicated coding model since Devstral 2 retired on Jul 31, 2026. Deprecated Nov 30, 2026: API retires on Dec 31, 2026, with no alternative named by Mistral."
+    },
+    {
+      "id": "muse-spark-1.1",
+      "name": "Muse Spark 1.3",
+      "provider": "meta",
+      "providerName": "Meta",
+      "tier": "Standard",
+      "inputPerMTok": 1.25,
+      "outputPerMTok": 4.25,
+      "contextWindow": "1M tokens",
+      "batchDiscount": false,
+      "notes": "Latest Muse Spark (Sep 2, 2026) on the Meta Model API, Meta's first paid first-party API. Same $1.25/$4.25 as 1.1 (Jul 9) and 1.2 (Aug 5), which stay available. Cached input $0.15. Multimodal agentic model with computer use. Meta removed the Contributor-mode variants, which let Meta train on your content, from the Model API on Dec 16, 2026, and requests to them now fail; Contributor mode remains only with a Muse Code subscription. Still a public preview, but no longer US-only: access widened beyond the US with 1.2 on Aug 5."
+    },
+    {
+      "id": "muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "provider": "meta",
+      "providerName": "Meta",
+      "tier": "Budget",
+      "inputPerMTok": 0.07,
+      "outputPerMTok": 0.35,
+      "contextWindow": "1M tokens",
+      "batchDiscount": false,
+      "notes": "Latest Muse Ember on the Meta Model API, which Meta recommends for new work, with improved agentic task completion, coding subtasks, and document and image understanding over Muse Ember 1.0. Listed here since Dec 18, 2026; Meta's pages give no launch date. One rate at any context length: no long-context rates. Cached input $0.002. Max output 524,288 tokens. Standard mode only, with no batch discount."
+    },
+    {
+      "id": "muse-ember-1.0",
+      "name": "Muse Ember 1.0",
+      "provider": "meta",
+      "providerName": "Meta",
+      "tier": "Budget",
+      "inputPerMTok": 0.1,
+      "outputPerMTok": 0.5,
+      "contextWindow": "1M tokens",
+      "batchDiscount": false,
+      "notes": "The original Muse Ember, Meta's efficient execution model on the Meta Model API, built for high-volume sub-agent tasks, tool calls and routing, and now legacy: Meta recommends Muse Ember 1.1 for new work. Listed here since Nov 10, 2026; Meta's pages give no launch date. Rates shown are for requests up to 200K input tokens: a request over 200K, cached tokens included, bills the whole request at $0.30/$1.50. Cached input $0.004 ($0.012 above 200K). Max output 524,288 tokens. Standard mode only: no Contributor tier and no batch discount."
+    },
+    {
+      "id": "llama4-scout",
+      "name": "Llama 4 Scout",
+      "provider": "meta",
+      "providerName": "Meta",
+      "tier": "Budget",
+      "inputPerMTok": 0.1,
+      "outputPerMTok": 0.3,
+      "contextWindow": "10M tokens",
+      "batchDiscount": false,
+      "notes": "10M native context window, but DeepInfra, whose rate is shown, serves 320K. Hosts vary in both price and served context."
+    },
+    {
+      "id": "llama-3.3-70b",
+      "name": "Llama 3.3 70B",
+      "provider": "meta",
+      "providerName": "Meta",
+      "tier": "Standard",
+      "inputPerMTok": 0.1,
+      "outputPerMTok": 0.32,
+      "contextWindow": "128K",
+      "batchDiscount": false,
+      "notes": "Commodity host rates $0.10/$0.32 (DeepInfra). Varies widely by host."
+    },
+    {
+      "id": "llama-3-8b",
+      "name": "Llama 3.1 8B",
+      "provider": "meta",
+      "providerName": "Meta",
+      "tier": "Budget",
+      "inputPerMTok": 0.02,
+      "outputPerMTok": 0.04,
+      "contextWindow": "128K",
+      "batchDiscount": false,
+      "notes": "Llama 3.1 8B on hosted providers ($0.02/$0.04 on DeepInfra) — 128K context, the cheapest rate tracked. Supersedes the original Llama 3 8B (8K)."
+    },
+    {
+      "id": "deepseek-v4-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "provider": "deepseek",
+      "providerName": "DeepSeek",
+      "tier": "Budget",
+      "inputPerMTok": 0.3,
+      "outputPerMTok": 1.2,
+      "contextWindow": "1M tokens",
+      "batchDiscount": false,
+      "notes": "Listed at the peak rate. Since Aug 16, 2026 DeepSeek bills peak/off-peak: off-peak is half ($0.15/$0.60), and peak runs 01:00-04:00 and 06:00-10:00 UTC on weekdays (09:00-12:00 and 14:00-18:00 Beijing time); all other hours are off-peak, including weekends and Chinese public holidays in full. V4.1 Flash (Sep 10, 2026) replaced V4 Flash as deepseek-flash; the old model names route to it. Cache hits $0.006 peak / $0.003 off-peak. Native vision."
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro",
+      "provider": "deepseek",
+      "providerName": "DeepSeek",
+      "tier": "Standard",
+      "inputPerMTok": 1.32,
+      "outputPerMTok": 3.96,
+      "contextWindow": "1M tokens",
+      "batchDiscount": false,
+      "notes": "Listed at the peak rate after DeepSeek's Aug 16, 2026 price rise; off-peak is half ($0.66/$1.98) and covers weekends and Chinese public holidays in full. Cache hits $0.044 peak / $0.022 off-peak. A planned Sep 14 retirement was reversed, so V4 Pro stays available at unchanged billing."
+    }
+  ],
+  "creditPlans": [
+    {
+      "id": "manus-free",
+      "name": "Free",
+      "provider": "manus",
+      "providerName": "Manus",
+      "monthlyPriceUSD": 0,
+      "monthlyCredits": 1500,
+      "dailyRefresh": null,
+      "notes": "Daily refresh credits, capped at 1,500 a month and usable only for Manus 2.0 Lite tasks. Add-on credit packs require a paid plan."
+    },
+    {
+      "id": "manus-standard",
+      "name": "Pro (Standard)",
+      "provider": "manus",
+      "providerName": "Manus",
+      "monthlyPriceUSD": 20,
+      "monthlyCredits": 4000,
+      "dailyRefresh": null,
+      "notes": "For everyday research and projects."
+    },
+    {
+      "id": "manus-custom",
+      "name": "Pro (Customizable)",
+      "provider": "manus",
+      "providerName": "Manus",
+      "monthlyPriceUSD": 40,
+      "monthlyCredits": 8000,
+      "dailyRefresh": null,
+      "notes": "Deeper research and project generation."
+    },
+    {
+      "id": "manus-extended",
+      "name": "Pro (Extended)",
+      "provider": "manus",
+      "providerName": "Manus",
+      "monthlyPriceUSD": 200,
+      "monthlyCredits": 40000,
+      "dailyRefresh": null,
+      "notes": "Large-scale tasks and batch production."
+    }
+  ],
+  "sources": [
+    {
+      "provider": "anthropic",
+      "pages": [
+        "https://platform.claude.com/docs/en/about-claude/pricing.md",
+        "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      ],
+      "lastFullCheck": "2026-12-22"
+    },
+    {
+      "provider": "openai",
+      "pages": [
+        "https://developers.openai.com/api/docs/pricing.md",
+        "https://developers.openai.com/api/docs/deprecations.md"
+      ],
+      "lastFullCheck": "2026-12-22"
+    },
+    {
+      "provider": "google",
+      "pages": [
+        "https://aistudio.google.com/docs/pricing",
+        "https://aistudio.google.com/docs/deprecations"
+      ],
+      "lastFullCheck": "2026-12-22"
+    },
+    {
+      "provider": "xai",
+      "pages": [
+        "https://docs.grok.com/developers/pricing.md"
+      ],
+      "lastFullCheck": "2026-12-22"
+    },
+    {
+      "provider": "perplexity",
+      "pages": [
+        "https://docs.perplexity.ai/docs/agent-api/models.md",
+        "https://docs.perplexity.ai/docs/getting-started/pricing"
+      ],
+      "lastFullCheck": "2026-12-22"
+    },
+    {
+      "provider": "azure",
+      "pages": [
+        "https://prices.azure.com/api/retail/prices?currencyCode=%27USD%27&$filter=productName%20eq%20%27Azure%20OpenAI%20GPT6%27%20and%20armRegionName%20eq%20%27eastus2%27%20and%20type%20eq%20%27Consumption%27",
+        "https://prices.azure.com/api/retail/prices?currencyCode=%27USD%27&$filter=productName%20eq%20%27Azure%20OpenAI%20GPT5%27%20and%20armRegionName%20eq%20%27eastus2%27%20and%20type%20eq%20%27Consumption%27",
+        "https://prices.azure.com/api/retail/prices?currencyCode=%27USD%27&$filter=productName%20eq%20%27Azure%20OpenAI%20Reasoning%27%20and%20armRegionName%20eq%20%27eastus2%27%20and%20type%20eq%20%27Consumption%27",
+        "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+      ],
+      "lastFullCheck": "2026-12-22"
+    },
+    {
+      "provider": "mistral",
+      "pages": [
+        "https://mistral.ai/pricing/api",
+        "https://docs.mistral.ai/models"
+      ],
+      "lastFullCheck": "2026-12-22"
+    },
+    {
+      "provider": "meta",
+      "pages": [
+        "https://dev.meta.ai/docs/pricing-rate-limits",
+        "https://dev.meta.ai/docs/models",
+        "https://deepinfra.com/pricing",
+        "https://novita.ai/pricing"
+      ],
+      "lastFullCheck": "2026-12-22"
+    },
+    {
+      "provider": "deepseek",
+      "pages": [
+        "https://api-docs.deepseek.com/quick_start/pricing/"
+      ],
+      "lastFullCheck": "2026-12-22"
+    },
+    {
+      "provider": "manus",
+      "pages": [
+        "https://api.manus.im/user.v1.UserPublicService/GetExchangeInfo",
+        "https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them"
+      ],
+      "lastFullCheck": "2026-12-22"
+    }
+  ]
+}

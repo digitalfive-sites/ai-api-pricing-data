@@ -1,0 +1,33 @@
+{
+  "date": "2026-02",
+  "models": [
+    { "id": "opus-4.6", "provider": "anthropic", "inputPerMTok": 5.00, "outputPerMTok": 25.00 },
+    { "id": "sonnet-4.6", "provider": "anthropic", "inputPerMTok": 3.00, "outputPerMTok": 15.00 },
+    { "id": "haiku-4.5", "provider": "anthropic", "inputPerMTok": 0.80, "outputPerMTok": 4.00 },
+    { "id": "gpt-5.4", "provider": "openai", "inputPerMTok": 2.50, "outputPerMTok": 15.00 },
+    { "id": "gpt-5.4-mini", "provider": "openai", "inputPerMTok": 0.75, "outputPerMTok": 4.50 },
+    { "id": "gpt-5.4-nano", "provider": "openai", "inputPerMTok": 0.20, "outputPerMTok": 1.25 },
+    { "id": "o4-mini", "provider": "openai", "inputPerMTok": 4.00, "outputPerMTok": 16.00 },
+    { "id": "gemini-2.5-pro", "provider": "google", "inputPerMTok": 1.25, "outputPerMTok": 10.00 },
+    { "id": "gemini-2.5-flash", "provider": "google", "inputPerMTok": 0.30, "outputPerMTok": 0.60 },
+    { "id": "gemini-2.0-flash", "provider": "google", "inputPerMTok": 0.10, "outputPerMTok": 0.20 },
+    { "id": "grok-4.20", "provider": "xai", "inputPerMTok": 2.00, "outputPerMTok": 6.00 },
+    { "id": "grok-4.1-fast", "provider": "xai", "inputPerMTok": 0.20, "outputPerMTok": 0.50 },
+    { "id": "grok-4", "provider": "xai", "inputPerMTok": 3.00, "outputPerMTok": 15.00 },
+    { "id": "sonar-pro", "provider": "perplexity", "inputPerMTok": 3.00, "outputPerMTok": 15.00 },
+    { "id": "sonar-reasoning", "provider": "perplexity", "inputPerMTok": 2.00, "outputPerMTok": 8.00 },
+    { "id": "sonar", "provider": "perplexity", "inputPerMTok": 1.00, "outputPerMTok": 1.00 },
+    { "id": "azure-gpt-5.2", "provider": "azure", "inputPerMTok": 1.75, "outputPerMTok": 14.00 },
+    { "id": "azure-gpt-5-mini", "provider": "azure", "inputPerMTok": 0.25, "outputPerMTok": 2.00 },
+    { "id": "azure-o4-mini", "provider": "azure", "inputPerMTok": 1.10, "outputPerMTok": 4.40 },
+    { "id": "mistral-large", "provider": "mistral", "inputPerMTok": 0.60, "outputPerMTok": 1.80 },
+    { "id": "mistral-small", "provider": "mistral", "inputPerMTok": 0.15, "outputPerMTok": 0.60 },
+    { "id": "codestral", "provider": "mistral", "inputPerMTok": 0.40, "outputPerMTok": 2.00 },
+    { "id": "llama4-maverick", "provider": "meta", "inputPerMTok": 0.275, "outputPerMTok": 1.10 },
+    { "id": "llama-3.3-70b", "provider": "meta", "inputPerMTok": 0.88, "outputPerMTok": 0.88 },
+    { "id": "llama-3-8b", "provider": "meta", "inputPerMTok": 0.10, "outputPerMTok": 0.10 },
+    { "id": "deepseek-v3", "provider": "deepseek", "inputPerMTok": 0.27, "outputPerMTok": 1.10 },
+    { "id": "deepseek-r1", "provider": "deepseek", "inputPerMTok": 0.55, "outputPerMTok": 2.19 },
+    { "id": "deepseek-r1-0528", "provider": "deepseek", "inputPerMTok": 0.14, "outputPerMTok": 0.55 }
+  ]
+}
