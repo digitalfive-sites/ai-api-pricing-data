@@ -29,7 +29,7 @@
       "outputPerMTok": 50,
       "contextWindow": "1M tokens",
       "batchDiscount": true,
-      "notes": "Previous top tier (Sep 1, 2026), replacing Fable 5 at the same $10/$50, and now legacy since Fable 5.2 (Nov 9, 2026) arrived at $8/$40. Cache reads cut 75% to $0.25/MTok (0.025x input, as on Fable 5.2, against 0.05x on Opus 5.5 and Sonnet 5.5 and 0.1x on the other Claude models). 128K max output; thinking is always on."
+      "notes": "Previous top tier (Sep 1, 2026), replacing Fable 5 at the same $10/$50, and now legacy since Fable 5.2 (Nov 9, 2026) arrived at $8/$40. Cache reads cut 75% to $0.25/MTok (0.025x input, as on Fable 5.2, against 0.05x on Opus 5.6, Opus 5.5, Sonnet 5.6 and Sonnet 5.5 and 0.1x on the other Claude models). 128K max output; thinking is always on."
     },
     {
       "id": "fable-5",
@@ -861,7 +861,7 @@
         "https://platform.claude.com/docs/en/about-claude/pricing.md",
         "https://platform.claude.com/docs/en/about-claude/model-deprecations"
       ],
-      "lastFullCheck": "2026-12-22"
+      "lastFullCheck": "2026-12-23"
     },
     {
       "provider": "openai",
@@ -892,7 +892,7 @@
         "https://docs.perplexity.ai/docs/agent-api/models.md",
         "https://docs.perplexity.ai/docs/getting-started/pricing"
       ],
-      "lastFullCheck": "2026-12-22"
+      "lastFullCheck": "2026-12-23"
     },
     {
       "provider": "azure",
@@ -902,7 +902,7 @@
         "https://prices.azure.com/api/retail/prices?currencyCode=%27USD%27&$filter=productName%20eq%20%27Azure%20OpenAI%20Reasoning%27%20and%20armRegionName%20eq%20%27eastus2%27%20and%20type%20eq%20%27Consumption%27",
         "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       ],
-      "lastFullCheck": "2026-12-22"
+      "lastFullCheck": "2026-12-23"
     },
     {
       "provider": "mistral",
@@ -920,7 +920,7 @@
         "https://deepinfra.com/pricing",
         "https://novita.ai/pricing"
       ],
-      "lastFullCheck": "2026-12-22"
+      "lastFullCheck": "2026-12-23"
     },
     {
       "provider": "deepseek",
