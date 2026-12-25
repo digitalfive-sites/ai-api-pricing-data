@@ -3,7 +3,7 @@
   "source": "https://compareai.today",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "compareai.today",
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "version": "2026-12",
   "unit": "USD per million tokens (MTok)",
   "models": [
@@ -569,7 +569,7 @@
       "outputPerMTok": 0.5,
       "contextWindow": "1M tokens",
       "batchDiscount": false,
-      "notes": "Perplexity's own model on its Agent API and Orchestrator API (Dec 16, 2026), with a 1,048,576-token context window and up to 32,768 output tokens. Cached input $0.03. Web search and other tools are billed separately. No batch discount."
+      "notes": "Perplexity's own model on its Agent API and Orchestrator API (Dec 16, 2026), with a 1,048,576-token context window and up to 128,000 output tokens. Cached input $0.03. Web search and other tools are billed separately. No batch discount."
     },
     {
       "id": "azure-gpt-6-astra",
@@ -892,7 +892,7 @@
         "https://docs.perplexity.ai/docs/agent-api/models.md",
         "https://docs.perplexity.ai/docs/getting-started/pricing"
       ],
-      "lastFullCheck": "2026-12-23"
+      "lastFullCheck": "2026-12-24"
     },
     {
       "provider": "azure",
@@ -935,7 +935,7 @@
         "https://api.manus.im/user.v1.UserPublicService/GetExchangeInfo",
         "https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them"
       ],
-      "lastFullCheck": "2026-12-22"
+      "lastFullCheck": "2026-12-25"
     }
   ]
 }
