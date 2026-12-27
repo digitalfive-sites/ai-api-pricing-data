@@ -927,7 +927,7 @@
       "pages": [
         "https://api-docs.deepseek.com/quick_start/pricing/"
       ],
-      "lastFullCheck": "2026-12-22"
+      "lastFullCheck": "2026-12-26"
     },
     {
       "provider": "manus",
@@ -935,7 +935,7 @@
         "https://api.manus.im/user.v1.UserPublicService/GetExchangeInfo",
         "https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them"
       ],
-      "lastFullCheck": "2026-12-25"
+      "lastFullCheck": "2026-12-26"
     }
   ]
 }
