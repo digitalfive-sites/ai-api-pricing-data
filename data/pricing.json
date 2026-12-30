@@ -902,7 +902,7 @@
         "https://prices.azure.com/api/retail/prices?currencyCode=%27USD%27&$filter=productName%20eq%20%27Azure%20OpenAI%20Reasoning%27%20and%20armRegionName%20eq%20%27eastus2%27%20and%20type%20eq%20%27Consumption%27",
         "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       ],
-      "lastFullCheck": "2026-12-23"
+      "lastFullCheck": "2026-12-30"
     },
     {
       "provider": "mistral",
@@ -910,7 +910,7 @@
         "https://mistral.ai/pricing/api",
         "https://docs.mistral.ai/models"
       ],
-      "lastFullCheck": "2026-12-29"
+      "lastFullCheck": "2026-12-30"
     },
     {
       "provider": "meta",
@@ -920,7 +920,7 @@
         "https://deepinfra.com/pricing",
         "https://novita.ai/pricing"
       ],
-      "lastFullCheck": "2026-12-28"
+      "lastFullCheck": "2026-12-30"
     },
     {
       "provider": "deepseek",

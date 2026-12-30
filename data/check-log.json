@@ -1,6 +1,7 @@
 {
  "v": 1,
  "runs": [
+  {"at":"2026-12-30T03:03:28Z","kind":"focused","outcome":"no-change","read":["azure","meta","mistral"]},
   {"at":"2026-12-29T02:10:28Z","kind":"focused","outcome":"no-change","read":["anthropic","google","manus","mistral"]},
   {"at":"2026-12-28T21:25:28Z","kind":"focused","outcome":"no-change","read":["anthropic","google","manus","meta","perplexity"]},
   {"at":"2026-12-27T02:22:28Z","kind":"compare","outcome":"no-change"},
