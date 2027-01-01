@@ -877,14 +877,14 @@
         "https://aistudio.google.com/docs/pricing",
         "https://aistudio.google.com/docs/deprecations"
       ],
-      "lastFullCheck": "2026-12-29"
+      "lastFullCheck": "2026-12-31"
     },
     {
       "provider": "xai",
       "pages": [
         "https://docs.grok.com/developers/pricing.md"
       ],
-      "lastFullCheck": "2026-12-22"
+      "lastFullCheck": "2027-01-01"
     },
     {
       "provider": "perplexity",
@@ -920,7 +920,7 @@
         "https://deepinfra.com/pricing",
         "https://novita.ai/pricing"
       ],
-      "lastFullCheck": "2026-12-30"
+      "lastFullCheck": "2027-01-01"
     },
     {
       "provider": "deepseek",
@@ -935,7 +935,7 @@
         "https://api.manus.im/user.v1.UserPublicService/GetExchangeInfo",
         "https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them"
       ],
-      "lastFullCheck": "2026-12-29"
+      "lastFullCheck": "2026-12-31"
     }
   ]
 }
